@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Şen Minik – Çocuk Giyim | Mersin</title>
+  <meta name="description" content="Şen Minik: Mersin'den kaliteli, güvenilir ve hızlı çocuk giyim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header & footer are injected by script.js so every page shares them -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow" data-i18n="hero.eyebrow"></span>
+          <h1 data-i18n="hero.title"></h1>
+          <p data-i18n="hero.text"></p>
+          <div class="btn-row">
+            <a href="catalog.html" class="btn btn-primary" data-i18n="hero.cta1"></a>
+            <a href="about.html" class="btn btn-ghost" data-i18n="hero.cta2"></a>
+          </div>
+        </div>
+        <!-- Replace images/hero.jpg with your own photo -->
+        <div class="hero-img ph"><img src="images/hero.jpg" alt="Şen Minik" onerror="this.remove()"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS (rendered from data.js) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="feat.title"></h2>
+          <p data-i18n="feat.sub"></p>
+        </div>
+        <div id="featured" class="grid"></div>
+        <p class="center"><a href="catalog.html" class="btn btn-ghost" data-i18n="feat.all"></a></p>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="ben.title"></h2></div>
+        <div class="benefits">
+          <div><span class="ico">✦</span><h3 data-i18n="ben.1t"></h3><p data-i18n="ben.1d"></p></div>
+          <div><span class="ico">✦</span><h3 data-i18n="ben.2t"></h3><p data-i18n="ben.2d"></p></div>
+          <div><span class="ico">✦</span><h3 data-i18n="ben.3t"></h3><p data-i18n="ben.3d"></p></div>
+          <div><span class="ico">✦</span><h3 data-i18n="ben.4t"></h3><p data-i18n="ben.4d"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2 data-i18n="rev.title"></h2><p data-i18n="rev.sub"></p></div>
+        <div id="reviews" class="reviews"></div>
+        <p class="center"><a href="reviews.html" class="btn btn-ghost" data-i18n="rev.all"></a></p>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+      <div class="container">
+        <h2 data-i18n="cta.title"></h2>
+        <p data-i18n="cta.text"></p>
+        <a id="cta-wa" class="btn btn-wa" target="_blank" rel="noopener" data-i18n="cta.btn"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
